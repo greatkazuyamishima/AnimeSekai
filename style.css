@@ -27,6 +27,11 @@ button {
     padding: 10px;
     width: 200px;
     border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
 }
 
 .card img {

@@ -4,24 +4,20 @@
     <title>AnimeSekai</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <h1>AnimeSekai</h1>
-
-    <input 
-        type="text" 
-        id="searchInput" 
-        placeholder="Search Anime..."
-    >
-
-    <button onclick="searchAnime()">
-        Search
-    </button>
-
-    <div id="animeContainer"></div>
-
-    <script src="script.js"></script>
-
+<h1>AnimeSekai</h1>
+<input type="text" id="searchInput" placeholder="Search Anime...">
+<button onclick="searchAnime()">Search</button>
+<select id="filter" onchange="applyChanges()">
+    <option value="">All</option>
+    <option value="high">High Rated (8+)</option>
+</select>
+<select id="sort" onchange="applyChanges()">
+    <option value="">Sort</option>
+    <option value="az">A-Z</option>
+    <option value="rating">Rating</option>
+</select>
+<div id="animeContainer"></div>
+<script src="script.js"></script>
 </body>
 </html>
