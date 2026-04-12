@@ -5,19 +5,46 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>AnimeSekai</h1>
-<input type="text" id="searchInput" placeholder="Search Anime...">
-<button onclick="searchAnime()">Search</button>
-<select id="filter" onchange="applyChanges()">
-    <option value="">All</option>
-    <option value="high">High Rated (8+)</option>
-</select>
-<select id="sort" onchange="applyChanges()">
-    <option value="">Sort</option>
-    <option value="az">A-Z</option>
-    <option value="rating">Rating</option>
-</select>
+
+<header>
+    <h1>AnimeSekai</h1>
+    <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search Anime...">
+        <button onclick="searchAnime()">Search</button>
+
+        <select id="filter" onchange="applyChanges()">
+            <option value="">All</option>
+            <option value="high">High Rated (8+)</option>
+        </select>
+
+        <select id="sort" onchange="applyChanges()">
+            <option value="">Sort</option>
+            <option value="az">A-Z</option>
+            <option value="rating">Rating</option>
+        </select>
+
+        <button onclick="showFavorites()">❤️ Favorites</button>
+    </div>
+</header>
+
+<div id="banner">
+    <img id="bannerBg">
+    <img id="bannerPoster">
+    <div id="bannerInfo"></div>
+</div>
+
+<p id="loading">Loading...</p>
+
 <div id="animeContainer"></div>
+
+<div id="popup">
+    <div id="popupContent">
+        <span id="closeBtn">&times;</span>
+        <img id="popupImg">
+        <div id="popupInfo"></div>
+    </div>
+</div>
+
 <script src="script.js"></script>
 </body>
 </html>
